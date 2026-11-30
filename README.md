@@ -1,3 +1,3 @@
 # Architecture
 
-[1 задание](Homework.md)
+- [1 задание](Homework.md)
